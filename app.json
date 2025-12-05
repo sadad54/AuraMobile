@@ -1,16 +1,15 @@
 {
   "expo": {
-    "name": "AuraMobile",
-    "slug": "AuraMobile",
-    "version": "1.0.0",
+    "name": "AURA",
+    "slug": "aura-expo",
+    "version": "0.1.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#F6F8FA"
     },
     "ios": {
       "supportsTablet": true
@@ -18,10 +17,8 @@
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
-      },
-      "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+        "backgroundColor": "#F6F8FA"
+      }
     },
     "web": {
       "favicon": "./assets/favicon.png"
